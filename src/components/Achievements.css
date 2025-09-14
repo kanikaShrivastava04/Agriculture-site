@@ -1,0 +1,50 @@
+.achievements-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 50px;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left side */
+.achievements-left {
+  flex: 1;
+  z-index: 1;
+}
+
+.achievements-small {
+  color: #27ae60;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.achievements-left h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* Right side stats */
+.achievements-right {
+  flex: 2;
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+  z-index: 1;
+}
+
+.achievement-item h3 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #f2b632; /* yellow/orange */
+  margin-bottom: 5px;
+}
+
+.achievement-item p {
+  font-size: 14px;
+  color: #333;
+}

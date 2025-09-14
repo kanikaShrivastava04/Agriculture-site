@@ -1,0 +1,42 @@
+.testimonial-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  background-color: #f4f6f5;
+}
+
+.testimonial-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-img {
+  max-width: 400px;
+  height: auto;
+}
+
+.testimonial-right {
+  flex: 1;
+  padding-left: 60px;
+}
+
+.testimonial-text {
+  font-size: 18px;
+  font-style: italic;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.testimonial-name {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.testimonial-role {
+  color: green;
+  font-size: 15px;
+}

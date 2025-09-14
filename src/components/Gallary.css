@@ -1,0 +1,48 @@
+.gallary-section{
+    text-align: center; 
+    padding: 50px 20px;
+     background: #fff; 
+
+} 
+
+.gallary-header{
+    margin-bottom:40px ;
+} 
+.gallary-heading{
+    color: #27ae60; 
+    font-size: 14px; 
+    font-weight: 600; 
+    letter-spacing: 1px; 
+    margin-bottom: 10px;
+} 
+
+.gallary-header h2{
+    font-size: 28px; 
+    font-weight: bold; 
+    margin-bottom: 10px;
+} 
+.underline {
+    width: 60px; 
+    height: 3px; 
+    background: #27ae60; 
+    margin: 0 auto; 
+    border-radius: 2px;
+} 
+.gallary-container {
+  display: flex;
+ justify-content: center;
+  gap: 15px; 
+  flex-wrap: nowrap;
+}
+
+.gallary-item img {
+  width: 350px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.gallary-item img:hover {
+  transform: scale(1.05);
+}

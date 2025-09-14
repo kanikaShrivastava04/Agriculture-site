@@ -1,0 +1,81 @@
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4caf50;
+  margin-left: 90px;
+}
+
+.logo span {
+  color: black; 
+ 
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ff9800;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px; 
+  margin-right: 90px;
+}
+
+.like-btn,
+.cart-btn {
+  background-color: skyblue;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 10px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  transition: 0.3s;
+}
+.cart-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: green;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+

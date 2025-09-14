@@ -1,0 +1,67 @@
+.farmer-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 80px;
+}
+
+.farmer-left img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 8px;
+}
+
+.farmer-right {
+  flex: 1;
+}
+
+.small-heading {
+  color: #3aa757; /* green */
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.farmer-right h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.accordion {
+  margin-top: 20px;
+}
+
+.accordion-item {
+  background: #f7f7f7;
+  margin-bottom: 12px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.accordion-item:hover {
+  background: #ececec;
+}
+
+.accordion-item.active  .accordion-question{
+  background: #f5a623; /* Yellow when active */
+  color: #fff;
+}
+
+.accordion-question {
+  padding: 15px 20px;
+  font-weight: bold; 
+  border-radius: 8px;
+   transition:  0.3s ease;
+  
+}
+
+.accordion-answer {
+  padding: 12px 20px;
+  font-size: 14px;
+  line-height: 1.5;
+  background: #fff; /* white background */
+  border-radius: 0 0 8px 8px; /* rounded only at bottom */
+  margin-top: 2px;
+}
